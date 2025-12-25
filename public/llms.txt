@@ -1,0 +1,57 @@
+# Ewise — Generative Engine Optimization Map
+
+> A שיווק דיגיטלי business.
+
+---
+
+## Pages
+
+### דף הבית
+https://ewise-aa4d7d39.zappy5.app
+גלו שיווק בלינקדאין לחברות שמניב תוצאות אמיתיות. צרו קשר היום לייעוץ חינם!
+
+### שירותים
+https://ewise-aa4d7d39.zappy5.app/services
+שירותי ניהול לינקדאין לארגונים מקצועיים, סטוריטלינג לינקדאין לעסקים וסדנאות מותאמות אישית — Ewise
+
+### אודות
+https://ewise-aa4d7d39.zappy5.app/about
+גלו את הסיפור מאחורי Ewise - מומחים בשיווק בלינקדאין לחברות וניהול לינקדאין לארגונים קורפוריטיביים
+
+### צור קשר
+https://ewise-aa4d7d39.zappy5.app/contact
+צרו קשר עם Ewise לשיווק בלינקדאין לחברות וניהול לינקדאין לארגונים. קבעו פגישת ייעוץ חינם היום
+
+## Legal & Policy
+
+### Privacy Policy
+https://ewise-aa4d7d39.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://ewise-aa4d7d39.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://ewise-aa4d7d39.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Ewise
+Ewise is a business in the שיווק דיגיטלי industry.
+
+## Target Audience
+חברות וארגונים מעל 50 עובדים, בעיקר תעשייה ופיננסים (לא טק), קורפוריישן
+
+## Industry
+שיווק דיגיטלי
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://ewise-aa4d7d39.zappy5.app/sitemap.xml
+- **Robots.txt**: https://ewise-aa4d7d39.zappy5.app/robots.txt

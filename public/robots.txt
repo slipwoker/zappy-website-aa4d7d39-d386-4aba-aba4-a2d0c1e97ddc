@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ewise-aa4d7d39.zappy5.app/sitemap.xml
